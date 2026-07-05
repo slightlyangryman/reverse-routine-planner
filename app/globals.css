@@ -1,0 +1,18 @@
+@import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+
+html { font-family: "Pretendard Variable", Pretendard, -apple-system, system-ui, "Segoe UI", sans-serif; }
+body { @apply bg-paper text-ink antialiased; }
+
+.card { @apply bg-card rounded-xl2 shadow-card border border-line; }
+.btn { @apply inline-flex items-center justify-center rounded-lg px-3 py-2 text-sm font-semibold transition-colors disabled:opacity-50; }
+.btn-primary { @apply btn bg-pine text-white hover:bg-pinedeep; }
+.btn-ghost { @apply btn bg-transparent border border-line hover:bg-paper; }
+.btn-danger { @apply btn bg-danger/10 text-danger hover:bg-danger/20; }
+.input { @apply w-full rounded-lg border border-line bg-white px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-pine/40; }
+.label { @apply block text-xs font-semibold text-mute mb-1; }
+.chip { @apply inline-flex items-center rounded-full px-2 py-0.5 text-[11px] font-semibold; }
